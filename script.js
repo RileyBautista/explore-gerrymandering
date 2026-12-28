@@ -3,6 +3,10 @@ const firstElectionButton = document.getElementById("thingy");
 const gerrymanderingTimeButton = document.getElementById("thingy2");
 const gerrymanderedElectionButton = document.getElementById("thingy3");
 const gerrymanderedElectionResultsButton = document.getElementById("thingy4");
+const waitWhatButton = document.getElementById("wait-what-button");
+const potentialSolutionsButton = document.getElementById("see-potential-solutions");
+const seeOurSolutionButton = document.getElementById("see-voting-solution");
+
 var randomStuff = document.getElementById("random-stuff");
 var pickYoParties = document.getElementById("pick-yo-parties");
 var btnClick = document.getElementById("btn-click");
@@ -16,6 +20,9 @@ firstElectionButton.addEventListener("click", showFirstElectionResults);
 gerrymanderingTimeButton.addEventListener("click", showGerrymanderingPlot);
 gerrymanderedElectionButton.addEventListener("click", showGerrymanderedElection);
 gerrymanderedElectionResultsButton.addEventListener("click", showGerrymanderedElectionResults);
+waitWhatButton.addEventListener("click", showWaitWhat);
+potentialSolutionsButton.addEventListener("click", showPotentialSolutions);
+seeOurSolutionButton.addEventListener("click", showOurSolution);
 
 function showFirstElectionResults(){
     btnClickAudio();
@@ -253,4 +260,20 @@ function showGerrymanderedElectionResults(){
     document.getElementById("gerrymandered-election-winner").classList.toggle("hide");
     document.getElementById("placeholder8").classList.toggle("hide");
     document.getElementById("geg-winners").classList.toggle("hide");
+    document.getElementById("wait-what-button").classList.toggle("hide");
+}
+
+function showPotentialSolutions(){
+    btnClickAudio();
+    document.getElementById("solution-video").classList.toggle("hide");
+}
+
+function showWaitWhat(){
+    btnClickAudio();
+    document.getElementById("wait-what").classList.toggle("hide");
+}
+
+function showOurSolution(){
+    btnClickAudio();
+    document.getElementById("solution-and-conclusion").classList.toggle("hide");
 }
