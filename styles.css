@@ -1,0 +1,35 @@
+header {
+    text-align: center;
+}
+
+main h1,h2,h3,p {
+    padding-left: 50px;
+}
+
+#ZE-PROCLAMATION {
+    background-color: beige;
+    width: 75%;
+    padding: 10px;
+    margin-left: auto;
+    margin-right: auto;
+    font-family: 'Gideon Roman';
+    background-image: url("https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwallpapers.com%2Fimages%2Fhd%2Fold-paper-texture-light-pink-parchment-4wjwp3t6huj0bpty.jpg&f=1&nofb=1&ipt=eb481a8c3c609330b037abbf62a7afd597051007e5a541b801ad474bec349e04&ipo=images");
+}
+
+#ZE-PROCLAMATION h3 {
+    padding: 10px;
+    text-align: center;
+    font-family: 'Gideon Roman';
+}
+
+form {
+    padding-left: 50px;
+}
+#random-stuff {
+    margin-top: 50px;
+}
+
+img {
+    margin-left: auto;
+    margin-right: auto;
+}
