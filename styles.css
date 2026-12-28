@@ -1,16 +1,18 @@
-header {
-    text-align: center;
-    background-color: #283618;
-    color: #FEFAE0;
-    padding-top: 1px;
-}
+
 
 body {
     font-family: 'Roboto';
     color: #283618;
 }
 
-main h1,h2,h3,h4,p {
+a:link {
+    color: #FEFAE0;
+}
+a:visited {
+    color: #FEFAE0;
+}
+
+main h1,main h2 ,main h3, main h4, main p {
     padding-left: 50px;
 }
 
@@ -18,6 +20,14 @@ main h1,h2,h3,h4,p {
     color: red;
     font-weight: 700;
     font-style: italic;
+}
+
+header {
+    text-align: center;
+    background-color: #283618;
+    margin: 0px;
+    padding: 10px;
+    color: #FEFAE0;
 }
 
 #ZE-PROCLAMATION {
@@ -49,6 +59,7 @@ input, button {
     color: #FEFAE0;
     background-color: #283618;
     border-radius: 6px;
+    margin-top: 10px;
 }
 
 input:hover, button:hover {
