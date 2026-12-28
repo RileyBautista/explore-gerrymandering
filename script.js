@@ -19,6 +19,7 @@ function showFirstElectionResults(){
     document.getElementById("feg-winners").classList.toggle("hide");
     document.getElementById("placeholder6").classList.toggle("hide");
     document.getElementById("thingy").remove();
+    document.getElementById("thingy2").classList.toggle("hide");
 }
 
 function finalizeParties(){
@@ -94,6 +95,7 @@ function updateWebsite(){
     document.getElementById("party2Img").src = party2Image;
 
     document.getElementById("random-stuff").classList.toggle("hide");
+    document.getElementById("the-first-election").classList.toggle("hide");
     pickYoParties.remove();
     firstElectionGraph();
     gerrymanderedElectionGraph()
