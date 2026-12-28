@@ -70,7 +70,7 @@ img {
     margin-left: 50px;
 }
 
-#feg-winners {
+#feg-winners, #geg-winners {
     display: grid;
     grid-template-columns: auto auto auto auto auto;
     margin-left: 50px;
@@ -107,7 +107,7 @@ iframe {
     border-style: solid;
 }
 
-#thingy, #thingy2, #thingy3 {
+#thingy, #thingy2, #thingy3, #thingy4 {
     margin-left: 50px;
 }
 

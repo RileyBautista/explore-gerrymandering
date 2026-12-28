@@ -1,6 +1,8 @@
 const submitButton = document.getElementById("submit");
 const firstElectionButton = document.getElementById("thingy");
-const gerrymanderingTime = document.getElementById("thingy2");
+const gerrymanderingTimeButton = document.getElementById("thingy2");
+const gerrymanderedElectionButton = document.getElementById("thingy3");
+const gerrymanderedElectionResultsButton = document.getElementById("thingy4");
 var randomStuff = document.getElementById("random-stuff");
 var pickYoParties = document.getElementById("pick-yo-parties");
 let party1, party1Name, party1Image;
@@ -8,6 +10,9 @@ let party2, party2Name, party2Image;
 
 submitButton.addEventListener("click", finalizeParties);
 firstElectionButton.addEventListener("click", showFirstElectionResults);
+gerrymanderingTimeButton.addEventListener("click", showGerrymanderingPlot);
+gerrymanderedElectionButton.addEventListener("click", showGerrymanderedElection);
+gerrymanderedElectionResultsButton.addEventListener("click", showGerrymanderedElectionResults);
 
 function showFirstElectionResults(){
     document.getElementById("first-election-winner").classList.toggle("hide");
@@ -87,6 +92,8 @@ function updateWebsite(){
     document.getElementById("placeholder8").innerHTML = `THE ` + party1Name + ` HAS A MAJORITY`;
     document.getElementById("party1Img").src = party1Image;
     document.getElementById("party2Img").src = party2Image;
+
+    document.getElementById("random-stuff").classList.toggle("hide");
     pickYoParties.remove();
     firstElectionGraph();
     gerrymanderedElectionGraph()
@@ -199,4 +206,18 @@ function gerrymanderedElectionGraph(){
         `
     }
 });
+}
+
+function showGerrymanderingPlot(){
+    document.getElementById("plotting").classList.toggle("hide");
+}
+
+function showGerrymanderedElection(){
+    document.getElementById("gerrymandered").classList.toggle("hide");
+}
+
+function showGerrymanderedElectionResults(){
+    document.getElementById("gerrymandered-election-winner").classList.toggle("hide");
+    document.getElementById("placeholder8").classList.toggle("hide");
+    document.getElementById("geg-winners").classList.toggle("hide");
 }
