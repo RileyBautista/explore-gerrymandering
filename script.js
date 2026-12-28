@@ -1,10 +1,20 @@
 const submitButton = document.getElementById("submit");
+const firstElectionButton = document.getElementById("thingy");
+const gerrymanderingTime = document.getElementById("thingy2");
 var randomStuff = document.getElementById("random-stuff");
 var pickYoParties = document.getElementById("pick-yo-parties");
 let party1, party1Name, party1Image;
 let party2, party2Name, party2Image;
 
 submitButton.addEventListener("click", finalizeParties);
+firstElectionButton.addEventListener("click", showFirstElectionResults);
+
+function showFirstElectionResults(){
+    document.getElementById("first-election-winner").classList.toggle("hide");
+    document.getElementById("feg-winners").classList.toggle("hide");
+    document.getElementById("placeholder6").classList.toggle("hide");
+    document.getElementById("thingy").remove();
+}
 
 function finalizeParties(){
     party1 = document.getElementById("party1selectionid").value;
@@ -72,10 +82,14 @@ function updateWebsite(){
     document.getElementById("placeholder2").innerHTML = 'What emerges within this new Democracy is two parties, ' + party1Name + ' and the '+ party2Name;
     document.getElementById("placeholder4").innerHTML = `<p>`+party1Name+`</p>`;
     document.getElementById("placeholder5").innerHTML = `<p>`+party2Name+`</p>`;
+    document.getElementById("placeholder6").innerHTML = `THE ` + party2Name + ` HAS A MAJORITY`;
+    document.getElementById("placeholder7").innerHTML = party1Name + ` doesn't like these results, and pay Weasel to draw new ranges that favor the ` + party1Name;
+    document.getElementById("placeholder8").innerHTML = `THE ` + party1Name + ` HAS A MAJORITY`;
     document.getElementById("party1Img").src = party1Image;
     document.getElementById("party2Img").src = party2Image;
     pickYoParties.remove();
     firstElectionGraph();
+    gerrymanderedElectionGraph()
 }
 
 function firstElectionGraph(){
@@ -85,7 +99,11 @@ function firstElectionGraph(){
         1,1,2,2,2,
         1,1,2,1,2,
         1,1,1,2,2,
-    ]
+    ];
+
+    const winners = [
+        1,1,2,2,2
+    ];
 
     const electionBoundaries = [
         1,2,3,4,5,
@@ -93,7 +111,7 @@ function firstElectionGraph(){
         1,2,3,4,5,
         1,2,3,4,5,
         1,2,3,4,5,
-    ]
+    ];
     
     firstElection.forEach((vote, index) => {
     if (vote === 1) {
@@ -105,6 +123,77 @@ function firstElectionGraph(){
     } else if (vote === 2) {
         document.getElementById("first-election-graph").innerHTML += `
         <div id="peg" class="party2-color election-boundary-`+electionBoundaries[index]+`">
+                    <p>`+party2Name+`</p>
+        </div>
+        `
+    }
+});
+    winners.forEach((vote, index) => {
+    if (vote === 1) {
+        document.getElementById("feg-winners").innerHTML += `
+        <div id="peg" class="party1-color election-boundary-`+electionBoundaries[index]+`">
+                    <p>`+party1Name+`</p>
+        </div>
+        `
+    } else if (vote === 2) {
+        document.getElementById("feg-winners").innerHTML += `
+        <div id="peg" class="party2-color election-boundary-`+electionBoundaries[index]+`">
+                    <p>`+party2Name+`</p>
+        </div>
+        `
+    }
+});
+}
+
+function gerrymanderedElectionGraph(){
+    const firstElection = [
+        1,1,2,2,2,
+        1,1,1,2,1,
+        1,1,2,2,2,
+        1,1,2,1,2,
+        1,1,1,2,2,
+    ];
+
+    const winners = [
+        1,1,1,2,2
+    ];
+    const winnersBoundaries = [
+        1,2,3,4,5
+    ];
+
+    const electionBoundaries = [
+        1,2,4,4,4,
+        1,2,3,4,4,
+        1,2,3,5,5,
+        1,2,3,3,5,
+        1,2,3,5,5,
+    ];
+    
+    firstElection.forEach((vote, index) => {
+    if (vote === 1) {
+        document.getElementById("gerrymandered-election-graph").innerHTML += `
+        <div id="peg" class="party1-color election-boundary-`+electionBoundaries[index]+`">
+                    <p>`+party1Name+`</p>
+        </div>
+        `
+    } else if (vote === 2) {
+        document.getElementById("gerrymandered-election-graph").innerHTML += `
+        <div id="peg" class="party2-color election-boundary-`+electionBoundaries[index]+`">
+                    <p>`+party2Name+`</p>
+        </div>
+        `
+    }
+});
+    winners.forEach((vote, index) => {
+    if (vote === 1) {
+        document.getElementById("geg-winners").innerHTML += `
+        <div id="peg" class="party1-color election-boundary-`+winnersBoundaries[index]+`">
+                    <p>`+party1Name+`</p>
+        </div>
+        `
+    } else if (vote === 2) {
+        document.getElementById("geg-winners").innerHTML += `
+        <div id="peg" class="party2-color election-boundary-`+winnersBoundaries[index]+`">
                     <p>`+party2Name+`</p>
         </div>
         `

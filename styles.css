@@ -2,7 +2,7 @@ header {
     text-align: center;
 }
 
-main h1,h2,h3,p {
+main h1,h2,h3,h4,p {
     padding-left: 50px;
 }
 
@@ -64,10 +64,20 @@ img {
     padding-right: 10px;
 }
 
-#first-election-graph {
+#first-election-graph, #gerrymandered-election-graph {
     display: grid;
     grid-template-columns: auto auto auto auto auto;
     margin-left: 50px;
+}
+
+#feg-winners {
+    display: grid;
+    grid-template-columns: auto auto auto auto auto;
+    margin-left: 50px;
+}
+
+iframe {
+    margin-left:50px;
 }
 
 #peg {
@@ -97,6 +107,10 @@ img {
     border-style: solid;
 }
 
+#thingy, #thingy2, #thingy3 {
+    margin-left: 50px;
+}
+
 .election-boundary-1 {
     border-color:aqua;
 }
@@ -120,3 +134,4 @@ img {
 .election-boundary-6 {
     border-color:gold;
 }
+
