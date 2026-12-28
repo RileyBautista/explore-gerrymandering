@@ -5,6 +5,9 @@ const gerrymanderedElectionButton = document.getElementById("thingy3");
 const gerrymanderedElectionResultsButton = document.getElementById("thingy4");
 var randomStuff = document.getElementById("random-stuff");
 var pickYoParties = document.getElementById("pick-yo-parties");
+var btnClick = document.getElementById("btn-click");
+var electionWinner = document.getElementById("election-winner");
+var suspense = document.getElementById("gerrymanderingahhhh");
 let party1, party1Name, party1Image;
 let party2, party2Name, party2Image;
 
@@ -15,6 +18,8 @@ gerrymanderedElectionButton.addEventListener("click", showGerrymanderedElection)
 gerrymanderedElectionResultsButton.addEventListener("click", showGerrymanderedElectionResults);
 
 function showFirstElectionResults(){
+    btnClickAudio();
+    electionWinnerAudio();
     document.getElementById("first-election-winner").classList.toggle("hide");
     document.getElementById("feg-winners").classList.toggle("hide");
     document.getElementById("placeholder6").classList.toggle("hide");
@@ -22,11 +27,32 @@ function showFirstElectionResults(){
     document.getElementById("thingy2").classList.toggle("hide");
 }
 
+function btnClickAudio(){
+    btnClick.currentTime = 0;
+    btnClick.play();
+}
+
+function electionWinnerAudio(){
+    electionWinner.currentTime = 0;
+    electionWinner.play();
+}
+
+function suspenseAudio(){
+    suspense.currentTime = 0;
+    suspense.play();
+
+}
+
 function finalizeParties(){
+    btnClickAudio();
     party1 = document.getElementById("party1selectionid").value;
     party2 = document.getElementById("party2selectionid").value;
-    setPartyVariables();
-    updateWebsite();
+    if(!(party1 == "unselected" || party2 == "unselected")){
+        setPartyVariables();
+        updateWebsite();
+    } else {
+        document.getElementById("warning").classList.remove("hide");
+    }
 }
 
 function setPartyVariables(){
@@ -88,9 +114,9 @@ function updateWebsite(){
     document.getElementById("placeholder2").innerHTML = 'What emerges within this new Democracy is two parties, ' + party1Name + ' and the '+ party2Name;
     document.getElementById("placeholder4").innerHTML = `<p>`+party1Name+`</p>`;
     document.getElementById("placeholder5").innerHTML = `<p>`+party2Name+`</p>`;
-    document.getElementById("placeholder6").innerHTML = `THE ` + party2Name + ` HAS A MAJORITY`;
+    document.getElementById("placeholder6").innerHTML = `THE ` + party2Name.toUpperCase() + ` HAS A MAJORITY`;
     document.getElementById("placeholder7").innerHTML = party1Name + ` doesn't like these results, and pay Weasel to draw new ranges that favor the ` + party1Name;
-    document.getElementById("placeholder8").innerHTML = `THE ` + party1Name + ` HAS A MAJORITY`;
+    document.getElementById("placeholder8").innerHTML = `THE ` + party1Name.toUpperCase() + ` HAS A MAJORITY`;
     document.getElementById("party1Img").src = party1Image;
     document.getElementById("party2Img").src = party2Image;
 
@@ -211,14 +237,19 @@ function gerrymanderedElectionGraph(){
 }
 
 function showGerrymanderingPlot(){
+    btnClickAudio();
+    suspenseAudio();
     document.getElementById("plotting").classList.toggle("hide");
 }
 
 function showGerrymanderedElection(){
+    btnClickAudio();
     document.getElementById("gerrymandered").classList.toggle("hide");
 }
 
 function showGerrymanderedElectionResults(){
+    btnClickAudio();
+    electionWinnerAudio();
     document.getElementById("gerrymandered-election-winner").classList.toggle("hide");
     document.getElementById("placeholder8").classList.toggle("hide");
     document.getElementById("geg-winners").classList.toggle("hide");

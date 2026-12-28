@@ -1,13 +1,28 @@
 header {
     text-align: center;
+    background-color: #283618;
+    color: #FEFAE0;
+    padding-top: 1px;
+}
+
+body {
+    font-family: 'Roboto';
+    color: #283618;
 }
 
 main h1,h2,h3,h4,p {
     padding-left: 50px;
 }
 
+#warning {
+    color: red;
+    font-weight: 700;
+    font-style: italic;
+}
+
 #ZE-PROCLAMATION {
     background-color: beige;
+    color: black;
     width: 75%;
     padding: 10px;
     margin-left: auto;
@@ -20,6 +35,24 @@ main h1,h2,h3,h4,p {
     padding: 10px;
     text-align: center;
     font-family: 'Gideon Roman';
+}
+
+select {
+    background-color: #283618;
+    padding: 10px;
+    border-radius: 6px;
+    color: #FEFAE0;
+}
+
+input, button {
+    padding: 10px;
+    color: #FEFAE0;
+    background-color: #283618;
+    border-radius: 6px;
+}
+
+input:hover, button:hover {
+    background-color: #141B0C;
 }
 
 form {

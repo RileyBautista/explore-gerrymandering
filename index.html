@@ -2,11 +2,15 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <audio id="btn-click" src="assets/click.mp3"></audio>
+    <audio id="election-winner" src="assets/election-winner.mp3"></audio>
+    <audio id="gerrymanderingahhhh" src="assets\gerrymanderingahhhh.mp3"></audio>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fondamento:ital@0;1&family=Gideon+Roman&display=swap" rel="stylesheet">    <link href="styles.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fondamento:ital@0;1&family=Gideon+Roman&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">    
     <link href="normalize.css" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
     <script src="script.js" defer></script>
     <title>Explore Gerrymandering</title>
 </head>
@@ -54,7 +58,7 @@
                         <br><br>
                     <input type="button" name="submit" id="submit" value="Finalize Parties">
                 </form>
-
+                <p id="warning" class="hide">Ensure you've selected both parties</p>
         </section>
         <hr>
         <section id="random-stuff" class="hide">
