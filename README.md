@@ -21,5 +21,7 @@ This is a fairly simplistic website to showcase the principle of Gerrymandering,
 - Images of animals were sourced from the Public Domain (I hope?? I clicked Public Domain on DuckDuckGo Images)
 - CGPGrey's Video
 
+### Try It Out!
+Try it out at https://explore-gerrymandering.rbautista.net
 
 Feel free to contribute to this repository, it probably desperately needs updates! 
