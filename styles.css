@@ -33,3 +33,90 @@ img {
     margin-left: auto;
     margin-right: auto;
 }
+
+.hide {
+    visibility: hidden;
+}
+
+#ze-two-parties {
+    display: flex;
+    flex-direction: row;
+    margin-left:50px;
+}
+
+#party-box {
+    background-color: black;
+    width:200px;
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+#party-box img {
+    width: 200px;
+    height: 200px;
+}
+
+#party-box p {
+    color: white;
+    text-align: center;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+#first-election-graph {
+    display: grid;
+    grid-template-columns: auto auto auto auto auto;
+    margin-left: 50px;
+}
+
+#peg {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#peg p {
+    padding-left: 0px;
+    text-align: center;
+}
+
+.party1-color {
+    color: #ffffff;
+    background-color: #606c38;
+    border-width: 4px;
+    border-radius: 10px;
+    border-style: solid;
+}
+
+.party2-color {
+    color: black;
+    background-color: #dda15e;
+    border-width: 4px;
+    border-radius: 10px;
+    border-style: solid;
+}
+
+.election-boundary-1 {
+    border-color:aqua;
+}
+
+.election-boundary-2 {
+    border-color: crimson;
+}
+
+.election-boundary-3 {
+    border-color: coral;
+}
+
+.election-boundary-4 {
+    border-color:chartreuse;
+}
+
+.election-boundary-5 {
+    border-color:deeppink;
+}
+
+.election-boundary-6 {
+    border-color:gold;
+}
